@@ -16,8 +16,6 @@ src/node/trustedSetups_esm.ts
 .idea
 
 # local env files
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -32,3 +30,8 @@ site/dist
 .vercel
 
 generated-chain-data.ts
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
